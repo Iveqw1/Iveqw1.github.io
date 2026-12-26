@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>responsive verify (temporary)</title>
+<style>
+  body { margin: 0; padding: 16px; background: #ddd; font: 12px/1.4 sans-serif; }
+  .row { display: flex; gap: 16px; align-items: flex-start; }
+  .cell { background: #fff; }
+  .cell p { margin: 0 0 4px; font-weight: 700; }
+  iframe { display: block; border: 1px solid #888; }
+</style>
+</head>
+<body>
+<div class="row">
+  <div class="cell">
+    <p>390 home</p>
+    <iframe src="/index.html?v=a644e00" width="390" height="1400"></iframe>
+  </div>
+  <div class="cell">
+    <p>390 post (zero-trust)</p>
+    <iframe id="post390" src="/posts/2026-11-30-zero-trust.html?v=a644e00" width="390" height="1400"></iframe>
+  </div>
+  <div class="cell">
+    <p>767 post</p>
+    <iframe id="post767" src="/posts/2026-11-30-zero-trust.html?v=a644e00" width="767" height="900"></iframe>
+  </div>
+  <div class="cell">
+    <p>768 post</p>
+    <iframe id="post768" src="/posts/2026-12-07-coupang-fine.html?v=a644e00" width="768" height="900"></iframe>
+  </div>
+</div>
+</body>
+</html>

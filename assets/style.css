@@ -557,6 +557,7 @@ button {
 /* ---------- projects ---------- */
 
 .projects {
+  max-width: var(--maxw-wide);
   padding-top: 10px;
   padding-bottom: 78px;
 }

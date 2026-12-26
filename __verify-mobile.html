@@ -5,9 +5,8 @@
 <meta name="robots" content="noindex,nofollow">
 <title>responsive verify (temporary)</title>
 <style>
-  body { margin: 0; padding: 16px; background: #ddd; font: 12px/1.4 sans-serif; }
-  .row { display: flex; gap: 16px; align-items: flex-start; }
-  .cell { background: #fff; }
+  body { margin: 0; padding: 12px; background: #ddd; font: 12px/1.4 sans-serif; }
+  .row { display: flex; gap: 14px; align-items: flex-start; }
   .cell p { margin: 0 0 4px; font-weight: 700; }
   iframe { display: block; border: 1px solid #888; }
 </style>
@@ -15,21 +14,31 @@
 <body>
 <div class="row">
   <div class="cell">
-    <p>390 home</p>
-    <iframe src="/index.html?v=a644e00" width="390" height="1400"></iframe>
+    <p>390 home (top)</p>
+    <iframe id="home390" src="/index.html?v=a644e00" width="390" height="860"></iframe>
   </div>
   <div class="cell">
-    <p>390 post (zero-trust)</p>
-    <iframe id="post390" src="/posts/2026-11-30-zero-trust.html?v=a644e00" width="390" height="1400"></iframe>
+    <p>390 post TOC area</p>
+    <iframe id="post390" src="/posts/2026-11-30-zero-trust.html?v=a644e00" width="390" height="860"></iframe>
   </div>
   <div class="cell">
-    <p>767 post</p>
-    <iframe id="post767" src="/posts/2026-11-30-zero-trust.html?v=a644e00" width="767" height="900"></iframe>
+    <p>390 coupang TOC area</p>
+    <iframe id="post390b" src="/posts/2026-12-07-coupang-fine.html?v=a644e00" width="390" height="860"></iframe>
   </div>
   <div class="cell">
-    <p>768 post</p>
-    <iframe id="post768" src="/posts/2026-12-07-coupang-fine.html?v=a644e00" width="768" height="900"></iframe>
+    <p>768 coupang (desktop default)</p>
+    <iframe id="post768" src="/posts/2026-12-07-coupang-fine.html?v=a644e00" width="768" height="860"></iframe>
   </div>
 </div>
+<script>
+  function jump() {
+    try {
+      document.getElementById('post390').contentWindow.scrollTo(0, 640);
+      document.getElementById('post390b').contentWindow.scrollTo(0, 640);
+      document.getElementById('post768').contentWindow.scrollTo(0, 780);
+    } catch (e) {}
+  }
+  window.addEventListener('load', function () { setTimeout(jump, 400); });
+</script>
 </body>
 </html>

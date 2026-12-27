@@ -9,6 +9,23 @@
   },
   "posts": [
     {
+      "id": "636962",
+      "slug": "2026-12-28-privacy-fine-standards",
+      "url": "https://iveqw1.github.io/posts/2026-12-28-privacy-fine-standards.html",
+      "title": "쿠팡 4,236억 원, 메타 2억 5,100만 유로 — 과징금은 무엇을 재는가",
+      "intro": "쿠팡은 4,235억 7,500만 원, 메타는 2억 5,100만 유로, 에퀴팩스는 최대 7억 달러. 숫자만 나란히 놓으면 비교가 될 것 같지만, 세 나라는 과징금을 매기는 기준 자체가 다릅니다.",
+      "category": "개인정보",
+      "tags": ["개인정보", "정책"],
+      "date": "2026-12-28",
+      "read_time": "9분 읽기",
+      "source": {
+        "outlet": "화담일보",
+        "title": "쿠팡 4,236억 원·메타 2억 5,100만 유로…개인정보 유출 과징금의 기준은",
+        "url": "https://www.hwadamilbo.com/news/636962",
+        "published_at": "2026-12-28T02:00:00+09:00"
+      }
+    },
+    {
       "id": "636965",
       "slug": "2026-12-27-ahnlab-security-investment",
       "url": "https://iveqw1.github.io/posts/2026-12-27-ahnlab-security-investment.html",

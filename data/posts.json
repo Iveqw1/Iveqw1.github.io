@@ -9,6 +9,23 @@
   },
   "posts": [
     {
+      "id": "636965",
+      "slug": "2026-12-27-ahnlab-security-investment",
+      "url": "https://iveqw1.github.io/posts/2026-12-27-ahnlab-security-investment.html",
+      "title": "주가는 두 배 뛰었는데, 전담조직은 3.3% — 안랩 기사를 쓰고 남은 질문",
+      "intro": "안랩 주가는 12월에 두 배 넘게 올랐고 국내 정보보호산업 매출은 처음으로 20조 원을 넘었습니다. 그런데 기업의 정보보호 전담조직은 3.3%, 담당 인력은 평균 1.4명입니다.",
+      "category": "보안 산업",
+      "tags": ["보안 산업", "정책", "AI 보안"],
+      "date": "2026-12-27",
+      "read_time": "9분 읽기",
+      "source": {
+        "outlet": "화담일보",
+        "title": "두 배 뛴 안랩 주가…기업의 보안 투자와 전문인력 확보, 더 미룰 수 없다",
+        "url": "https://www.hwadamilbo.com/news/636965",
+        "published_at": "2026-12-27T22:50:00+09:00"
+      }
+    },
+    {
       "id": "613068",
       "slug": "2026-12-07-coupang-fine",
       "url": "https://iveqw1.github.io/posts/2026-12-07-coupang-fine.html",

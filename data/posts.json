@@ -9,6 +9,23 @@
   },
   "posts": [
     {
+      "id": "636969",
+      "slug": "2026-12-28-everyone-ai-permissions",
+      "url": "https://iveqw1.github.io/posts/2026-12-28-everyone-ai-permissions.html",
+      "title": "AI가 편리해질수록, 내가 열어 준 권한부터 다시 보게 됐다 — '모두의 AI'와 최소권한 원칙",
+      "intro": "정부가 내놓은 '모두의 AI'는 전화와 문자, 카카오톡, TV에서도 불러 쓸 수 있습니다. 편해질수록 AI가 아는 내 정보와 내가 열어 준 권한도 함께 늘어납니다. 기사를 쓰면서 가장 오래 붙잡고 있던 질문은 'AI가 무엇을 할 수 있나'가 아니라 '내가 어디까지 허용했나'였습니다.",
+      "category": "AI 보안",
+      "tags": ["AI 보안", "개인정보", "정책"],
+      "date": "2026-12-28",
+      "read_time": "10분 읽기",
+      "source": {
+        "outlet": "화담일보",
+        "title": "'모두의 AI' 시대…내 AI 비서에게 어디까지 알려줘도 될까",
+        "url": "https://www.hwadamilbo.com/news/636969",
+        "published_at": "2026-12-28T06:00:00+09:00"
+      }
+    },
+    {
       "id": "636962",
       "slug": "2026-12-28-privacy-fine-standards",
       "url": "https://iveqw1.github.io/posts/2026-12-28-privacy-fine-standards.html",
